@@ -90,4 +90,29 @@ for(var i=0;i<arr.length;i++){
 
 ```
  
+### 5、设置table中单元格点击事件
+ ```
+ var $tdDeatl = $(
+            '<td class="balert">' +
+            '<input' +
+            ' class="balert_button" ' +
+            'type="button" value="详情" ' +
+            'onclick="+bookListTableItemClick(this)" ' +
+            'idd="' + obj.uuid +
+            '">' +
+            '</td>');
+        $tr.append($tdDeatl)
+        
+        
+function bookListTableItemClick(detalTag) {
+    var idd = detalTag.getAttribute("idd");
+    alert(idd);
+}
+
+ ```
+* 在上述代码中，通过jquery语法创建td标签，并将td标签添加到tr标签中，最后添加到table标签中去
+  在td标签 中添加了button类型的input标签，为其添加onclick点击事件 bookListTableItemClick(this)
+* 参数为 input 本身，在input标签中设置了自定义属性 idd；
+* 在点击事件中，通过getAttribute()方法来获取自定义属性idd对应的值 
+ 
 
