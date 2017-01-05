@@ -114,5 +114,20 @@ function bookListTableItemClick(detalTag) {
   在td标签 中添加了button类型的input标签，为其添加onclick点击事件 bookListTableItemClick(this)
 * 参数为 input 本身，在input标签中设置了自定义属性 idd；
 * 在点击事件中，通过getAttribute()方法来获取自定义属性idd对应的值 
+
+
+### 6、 清除表格中除第一行以外的所有的单元格
+#### 移除单元格
+```
+$("#book_list_table  tr:not(:first)").remove();
+
+```
+#### 移除单元格中的内容 
+```
+$("#book_list_table  tr:not(:first)").html("")
+或者
+$("#book_list_table  tr:not(:first)").empty("")
+
+```
  
 
